@@ -1,104 +1,34 @@
 <p align="center">
-  <img src="./assets/profile-header-ink-coral.svg" alt="EunHye Yoo · Cloud & AI Security" width="100%" />
+  <img src="./assets/profile-header-ink-coral.svg" alt="EunHye Yoo · Linux Systems &amp; Platform Operations" width="100%" />
 </p>
 
-<p align="center"><strong>Security Solution Implementation & Support · Cloud Security</strong></p>
-<p align="center"><a href="./README.md">한국어</a> · <a href="https://app.notion.com/p/3dd1b198732a8059b1b1f2f410f08dc6">Infrastructure Lab Notes</a></p>
+<p align="center"><a href="./README.md">한국어</a> · <a href="https://app.notion.com/p/3dd1b198732a8059b1b1f2f410f08dc6">Notion · Infrastructure Lab</a></p>
 
-## EunHye Yoo
+## EunHye (Eloise) Yoo | OS Technical Support Engineer
 
-**I bring people together and take the initiative when work needs doing.**
+I work on RHEL installation, configuration verification, and troubleshooting. I check network paths, storage, service status, and logs to isolate problems. My focus is Linux systems operations, with a growing interest in configuration automation and operating container and virtualization platforms.
 
-I configure service environments with Linux, networking, and AWS, and develop web APIs with Java and Spring Boot. I compare settings, HTTP responses, and database records to investigate problems.
+## Selected projects
 
-Studying and working in Canada, volunteering in Cambodia, and working with teachers, students, and parents taught me to adapt how I communicate to each person's situation and level of understanding. I listen first and explain things in terms they can follow. In team projects, I have contributed ideas, built features, and delivered the final presentation.
+### [OTTer Shield · Hybrid Infrastructure and AWS Deployment](https://github.com/team-blocks-lab/otter-shield)
 
-## Projects
+I led a five-person team as project manager and worked on the Canada branch network, the Store application and its AWS deployment, and the intranet and streaming web applications and APIs.
 
-### [OTTer Shield](https://github.com/team-blocks-lab/otter-shield)
+- **Branch networking** — Segmented the network with Sophos UTM and configured an IPsec VPN. [Branch network and AWS notes](https://app.notion.com/p/3ff1b198732a81c19379cd1f5730afbe)
+- **Store deployment** — Built and pushed images to ECR using GitHub Actions and deployed to EKS with Argo CD. Checked the image tag and rollout, then verified a simulated order over public HTTPS. [Deployment and order evidence](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m5-store/README.md)
+- **Intranet API** — Implemented session login, post CRUD, and image attachments. In local tests, verified a 401 response for unauthenticated requests and checked database changes after creating, updating, and deleting posts. [API test report](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m1-intranet/docs/TEST_REPORT.md)
+- **Video processing** — Implemented playback authorization and integrated Korean and English subtitles into the streaming application. [Application evidence](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/README.md) · [Python and Gemini subtitle processing](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m3-ott/ai-service/README.md)
 
-<p>
-  <img src="https://img.shields.io/badge/Sophos%20UTM-1B263B?style=flat-square&amp;logo=sophos&amp;logoColor=white" alt="Sophos UTM" height="24" />
-  <img src="https://img.shields.io/badge/AWS-1B263B?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS" height="24" />
-  <img src="https://img.shields.io/badge/CloudFormation-415A77?style=flat-square" alt="CloudFormation" height="24" />
-  <img src="https://img.shields.io/badge/EKS-415A77?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="EKS" height="24" />
-  <img src="https://img.shields.io/badge/Linux-1B263B?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" height="24" />
-</p>
+### [Linux 3-Tier · Server Separation and Connectivity](https://github.com/Eunhye-yoo/fullstack-integration-lab/blob/main/02-linux-3tier/README.md)
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="24" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="24" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" height="24" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman" height="24" />
-</p>
+Deployed React, a Spring Boot API, and MySQL on separate Ubuntu VMs and configured NAT and DNAT on a dedicated Linux router. Restricted the application database account to connections from the API host and checked that browser CRUD requests produced the expected database changes. [Network setup and troubleshooting](https://app.notion.com/p/3ed1b198732a815091d2e0030512f175)
 
-Hybrid infrastructure and security team project for an OTT service · Oct–Nov 2026
+### [EduPOP · Data Management and Access Control Review](https://github.com/Eunhye-yoo/EduPOP)
 
-**Assigned scope: Canada branch network · Cloud infrastructure · Intranet, OTT, Store, and AI subtitles**
+Implemented class management, instructor and student assignments, and grade analytics using Spring Boot and MyBatis. Reviewed the source to compare where class endpoints enforce academy ownership. [Implementation and review](https://github.com/Eunhye-yoo/EduPOP/blob/main/docs/access-control-review.md)
 
-- **Branch network** — Sophos UTM zones, PC configuration, and IPsec VPN connection
-- **AWS infrastructure** — CloudFormation VPC, subnet, and NAT configuration; EKS, deployment, and domain integration scope
-- **Intranet** — Login, sessions, post CRUD, and image uploads; HTTP response and database verification · [Implementation and tests](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m1-intranet/README.md)
-- **OTT web** — Registration, sessions, video queries, playback access checks, and Korean/English subtitles · [Implementation and tests](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m3-ott/README.md)
-- **Merchandise Store** — Member, product, cart, mock-order web/API design and AWS deployment design · [Design](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m5-store/README.md)
-- **AI subtitles** — LLM-based subtitle generation and OTT integration scope · [Development scope](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m3-ott/ai-service/README.md)
-- **Collaboration** — WBS preparation, task allocation, and meeting facilitation · [Collaboration records](https://github.com/team-blocks-lab/otter-shield/blob/main/WBS.md)
+## Certifications and exams
 
-[Canada network and AWS build notes](https://app.notion.com/p/3ff1b198732a81c19379cd1f5730afbe)
-
-### [Linux 3-Tier · Network Lab](https://github.com/Eunhye-yoo/fullstack-integration-lab)
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-1B263B?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" height="24" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu" height="24" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" height="24" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="24" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" />
-</p>
-
-Personal lab separating web, application, and database servers and checking traffic paths
-
-- **3-Tier configuration** — React, Spring Boot, and MySQL on three Ubuntu VMs; CRUD integration
-- **Networking and remote access** — Linux NAT router, IP forwarding, MASQUERADE/DNAT, and SSH/SCP
-- **Database access control** — Spring-host-specific MySQL account and remote connection checks
-- **Troubleshooting** — Netplan conflict resolution; IP, route, and NAT persistence after reboot
-
-[Configuration and tests](https://github.com/Eunhye-yoo/fullstack-integration-lab/blob/main/02-linux-3tier/README.md) · [Settings and troubleshooting](https://app.notion.com/p/3ed1b198732a815091d2e0030512f175)
-
-### [EduPOP](https://github.com/Eunhye-yoo/EduPOP)
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="24" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="24" />
-  <img src="https://img.shields.io/badge/MyBatis-415A77?style=flat-square" alt="MyBatis" height="24" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&amp;logo=thymeleaf&amp;logoColor=white" alt="Thymeleaf" height="24" />
-  <img src="https://img.shields.io/badge/JavaScript-B89B00?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" height="24" />
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&amp;logo=chartdotjs&amp;logoColor=white" alt="Chart.js" height="24" />
-</p>
-
-Academy operations and performance analysis web service · Five-person team · Aug–Sep 2026
-
-**My role: service idea · Class management and performance analysis · Final presentation**
-
-- **Class management** — Class creation, updates, and status management with Spring Boot/MyBatis
-- **Student and instructor assignment** — MySQL N:M mappings, duplicate/capacity checks, and soft deletion
-- **Access-control review** — Academy ownership checks and comparison of create, detail, update, and assignment routes
-- **Performance analysis** — Chart.js dashboards, individual reports, and shared monthly-report query logic
-- **Proposal and presentation** — Service idea, presentation preparation, and final delivery
-
-[Implementation and access control](https://github.com/Eunhye-yoo/EduPOP/blob/main/docs/access-control-review.en.md) · [Presentation](https://github.com/Eunhye-yoo/EduPOP/blob/main/docs/EduPOP_Portfolio_Eunhye_Yoo.pdf)
-
-## Certifications
-
-- **Network Administrator Level 2, Korea** — Certified
-- **Engineer Information Processing, Korea** — Written exam passed
-- **Linux Master Level 2, Korea** — First-stage exam passed
-
-## Notes & Communication
-
-I keep code and tests on GitHub, and infrastructure settings, commands, and troubleshooting notes on [Notion](https://app.notion.com/p/3dd1b198732a8059b1b1f2f410f08dc6). My commerce studies and work experience in Canada support reading technical documentation and communicating in English.
+- Network Administrator Level 2
+- Engineer Information Processing — written exam passed
+- Linux Master Level 2 — first exam passed
