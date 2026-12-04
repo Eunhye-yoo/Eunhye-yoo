@@ -4,9 +4,11 @@
 
 <p align="center"><a href="./README.md">한국어</a> · <a href="https://app.notion.com/p/3dd1b198732a8059b1b1f2f410f08dc6">Notion · Infrastructure Lab</a></p>
 
-## EunHye (Eloise) Yoo | OS Technical Support Engineer
+## Hi, I’m EunHye (Eloise) Yoo
 
-I work on RHEL installation, configuration verification, and troubleshooting. I check network paths, storage, service status, and logs to isolate problems. My focus is Linux systems operations, with a growing interest in configuration automation and operating container and virtualization platforms.
+I’m an **OS Technical Support Engineer** working with RHEL. I verify Linux installations and configurations, and use logs and settings to trace problems across networking, storage, and services. I document commands and verification results so another engineer can reproduce the work.
+
+I’m building on my Linux experience to learn configuration automation and container and virtualization platform operations.
 
 ## Selected projects
 
