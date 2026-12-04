@@ -1,104 +1,33 @@
 <p align="center">
-  <img src="./assets/profile-header-ink-coral.svg" alt="EunHye Yoo · Cloud & AI Security" width="100%" />
+  <img src="./assets/profile-header-ink-coral.svg" alt="EunHye Yoo · Linux Systems &amp; Platform Operations" width="100%" />
 </p>
 
-<p align="center"><strong>보안 솔루션 구축·기술지원 · 클라우드 보안</strong></p>
-<p align="center"><a href="./README.en.md">English</a> · <a href="https://app.notion.com/p/3dd1b198732a8059b1b1f2f410f08dc6">인프라 실습 노트</a></p>
+<p align="center"><a href="./README.en.md">English</a> · <a href="https://app.notion.com/p/3dd1b198732a8059b1b1f2f410f08dc6">Notion · 인프라 실습 노트</a></p>
 
-## 유은혜 | EunHye Yoo
+## 유은혜 | OS 기술지원 엔지니어
 
-**사람 사이에서는 팀의 소셜 허브, 일 앞에서는 먼저 움직이는 실행가.**
-
-사람들과 편하게 어울리고 필요한 일에는 먼저 나섭니다. 다양한 문화권에서 생활하고 강사·학생·학부모와 함께하며, 상대의 상황과 이해도에 맞춰 소통하는 힘을 길렀습니다. 먼저 이야기를 듣고 필요한 내용을 쉽게 풀어 전달하며 여러 사람 앞에서 설명하거나 발표하는 데도 자신이 있습니다.
-
-보안 솔루션 구축·기술지원 직무를 목표로 Linux·네트워크·AWS 환경 구성, 웹 서비스 개발·API 테스트를 해왔습니다. 직접 만들고 동작을 확인하고 막히는 부분은 해결해 가며 기술 역량을 쌓고 있습니다.
+RHEL 기반 서버의 설치·구성 검증과 장애 진단을 다룹니다. 네트워크, 스토리지, 서비스 상태와 로그를 대조해 문제 범위를 좁힙니다. Linux 시스템 운영을 기반으로 구성 자동화와 컨테이너·가상화 플랫폼 운영으로 영역을 넓히고 있습니다.
 
 ## 대표 프로젝트
 
-### [OTTer Shield](https://github.com/team-blocks-lab/otter-shield)
+### [OTTer Shield · 하이브리드 인프라 및 AWS 배포](https://github.com/team-blocks-lab/otter-shield)
 
-<p>
-  <img src="https://img.shields.io/badge/Sophos%20UTM-1B263B?style=flat-square&amp;logo=sophos&amp;logoColor=white" alt="Sophos UTM" height="24" />
-  <img src="https://img.shields.io/badge/AWS-1B263B?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS" height="24" />
-  <img src="https://img.shields.io/badge/CloudFormation-415A77?style=flat-square" alt="CloudFormation" height="24" />
-  <img src="https://img.shields.io/badge/EKS-415A77?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="EKS" height="24" />
-  <img src="https://img.shields.io/badge/Linux-1B263B?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" height="24" />
-</p>
+5인 팀 프로젝트에서 PM을 맡고 캐나다 지사망, Store 개발·AWS 배포, 사내 게시판과 OTT 웹·API를 담당했습니다.
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="24" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="24" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" height="24" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman" height="24" />
-</p>
+- **지사망** — Sophos UTM으로 네트워크 구역을 분리하고 IPsec VPN을 구성했습니다. [지사망·AWS 구축 기록](https://app.notion.com/p/3ff1b198732a81c19379cd1f5730afbe)
+- **Store 배포** — GitHub Actions에서 이미지를 빌드해 ECR에 올리고 Argo CD로 EKS에 반영했습니다. 이미지 태그와 롤아웃을 확인하고 공개 HTTPS에서 모의 주문을 검증했습니다. [배포·주문 검증](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m5-store/README.md)
+- **사내 게시판 API** — 세션 로그인, 게시글 CRUD, 이미지 첨부를 구현했습니다. 로컬에서 미로그인 요청의 401 응답과 등록·수정·삭제의 DB 반영을 확인했습니다. [API 테스트 기록](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m1-intranet/docs/TEST_REPORT.md)
+- **OTT 영상 처리** — 웹·API에 영상 재생 권한과 한·영 자막을 연결했습니다. [화면·API 검증](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/README.md) · [Python·Gemini 자막 처리](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m3-ott/ai-service/README.md)
 
-OTT 서비스를 위한 하이브리드 인프라·보안 팀 프로젝트 · 2026.10–11
+### [Linux 3-Tier · 서버 분리와 통신 검증](https://github.com/Eunhye-yoo/fullstack-integration-lab/blob/main/02-linux-3tier/README.md)
 
-**담당 범위: PM · 캐나다 지사망 · 클라우드 인프라 · 사내 게시판·OTT·굿즈 Store·AI 자막**
+Ubuntu VM에 React, Spring Boot API, MySQL을 분리 배치하고 별도 Linux 라우터에 NAT·DNAT를 구성했습니다. 애플리케이션 DB 계정의 접속 출발지를 API 서버로 제한하고, 브라우저의 CRUD 요청이 DB에 반영되는지 확인했습니다. [네트워크 구성·장애 기록](https://app.notion.com/p/3ed1b198732a815091d2e0030512f175)
 
-- **지사 네트워크** — Sophos UTM 구역 분리·PC 설정·IPsec VPN 연결
-- **AWS 인프라** — CloudFormation 기반 VPC·서브넷·NAT 구성, EKS·서비스 배포·도메인 연결 담당
-- **사내 게시판** — 로그인·세션·게시글 CRUD·이미지 첨부 구현, HTTP 응답·DB 검증 · [구현·검증](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m1-intranet/README.md)
-- **OTT 웹** — 회원가입·세션 인증·영상 조회·재생 권한 검사·한영 자막 연동 · [구현·검증](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m3-ott/README.md)
-- **굿즈 Store** — 회원·상품·장바구니·모의 주문 웹·API 및 AWS 배포 설계 · [설계 자료](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m5-store/README.md)
-- **AI 자막** — LLM 기반 자막 생성·OTT 연동 담당 · [개발 범위](https://github.com/team-blocks-lab/otter-shield/blob/main/apps/m3-ott/ai-service/README.md)
-- **팀 협업** — WBS 작성·업무 분담·회의 진행 · [협업 기록](https://github.com/team-blocks-lab/otter-shield/blob/main/WBS.md)
+### [EduPOP · 데이터 관리와 접근통제 검토](https://github.com/Eunhye-yoo/EduPOP)
 
-[캐나다망·AWS 구축 기록](https://app.notion.com/p/3ff1b198732a81c19379cd1f5730afbe)
+Spring Boot·MyBatis로 반 관리, 강사·학생 배정, 성적 분석 기능을 구현했습니다. 반 데이터에 접근할 때 학원 소유권 검사가 적용되는 범위를 소스에서 비교했습니다. [담당 코드·검토 기록](https://github.com/Eunhye-yoo/EduPOP/blob/main/docs/access-control-review.md)
 
-### [Linux·네트워크 인프라 실습](https://github.com/Eunhye-yoo/fullstack-integration-lab)
+## 자격
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-1B263B?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux" height="24" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu" height="24" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" height="24" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="24" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" />
-</p>
-
-Ubuntu 기반 웹·API·DB 서버 분리 및 네트워크 통신 검증
-
-- **3-Tier 구성** — Ubuntu VM 3대의 React·Spring Boot·MySQL 분리 및 CRUD 연동
-- **네트워크·원격 접속** — Linux NAT Router·IP Forwarding·MASQUERADE·DNAT·SSH/SCP 구성
-- **DB 접속 제어** — Spring 서버 전용 MySQL 계정·호스트 제한 및 원격 연결 확인
-- **장애 해결** — Netplan 충돌 해결 및 재부팅 후 IP·경로·NAT 유지 점검
-
-[구성·검증](https://github.com/Eunhye-yoo/fullstack-integration-lab/blob/main/02-linux-3tier/README.md) · [설정·문제 해결](https://app.notion.com/p/3ed1b198732a815091d2e0030512f175)
-
-### [EduPOP](https://github.com/Eunhye-yoo/EduPOP)
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="24" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="24" />
-  <img src="https://img.shields.io/badge/MyBatis-415A77?style=flat-square" alt="MyBatis" height="24" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" height="24" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&amp;logo=thymeleaf&amp;logoColor=white" alt="Thymeleaf" height="24" />
-  <img src="https://img.shields.io/badge/JavaScript-B89B00?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript" height="24" />
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&amp;logo=chartdotjs&amp;logoColor=white" alt="Chart.js" height="24" />
-</p>
-
-학원 운영·성적 분석 웹 서비스 · 5인 팀 · 2026.08–09
-
-**담당: 서비스 아이디어 제안 · 반 관리·성적 분석 기능 개발 · 최종 발표**
-
-- **반 관리** — Spring Boot·MyBatis 기반 반 생성·수정·상태 관리
-- **학생·강사 배정** — MySQL N:M 매핑·중복·정원 검사·Soft Delete 적용
-- **접근통제 검토** — 반 생성·상세 조회의 학원 소유권 검사 및 수정·배정 경로 비교
-- **성적 분석** — Chart.js 대시보드·개인 성적표 및 월간 리포트 공통 조회 로직 구현
-- **기획·발표** — 서비스 아이디어 제안·최종 발표 자료 정리·발표 진행
-
-[구현·접근통제](https://github.com/Eunhye-yoo/EduPOP/blob/main/docs/access-control-review.md) · [발표 자료](https://github.com/Eunhye-yoo/EduPOP/blob/main/docs/EduPOP_Portfolio_Eunhye_Yoo.pdf)
-
-## 자격증
-
-- **네트워크관리사 2급** — 취득
-- **정보처리기사** — 필기 합격
-- **리눅스마스터 2급** — 1차 합격
-
-## 기록과 소통
-
-GitHub에는 코드와 테스트 자료를, [Notion](https://app.notion.com/p/3dd1b198732a8059b1b1f2f410f08dc6)에는 인프라 설정·명령어·문제 해결 과정을 기록합니다. 캐나다에서 경영학을 공부하고 일한 경험을 영문 기술문서 읽기와 영어 소통에 활용합니다.
+- 네트워크관리사 2급
+- 정보처리기사 필기 합격 · 리눅스마스터 2급 1차 합격
